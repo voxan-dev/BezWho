@@ -1,3 +1,6 @@
+<img width="740" height="539" alt="image" src="https://github.com/user-attachments/assets/73daddd2-6d83-4f9a-bd41-ce235e8a7115" />
+
+
 # BezWho – Who's online for WildStar
 
 **English** · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md)
